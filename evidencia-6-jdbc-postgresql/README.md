@@ -22,7 +22,7 @@
 ## Observaciones de revisión
 
 - El ZIP contiene los archivos fuente indicados en el documento.
-- El POM debe declarar explícitamente una versión moderna de `maven-compiler-plugin` con `<release>21</release>`; la configuración actual solo declara `maven.compiler.release` y puede depender de la versión efectiva del plugin.
+- El POM corregido declara explícitamente `maven-compiler-plugin` 3.13.0 y `<release>21</release>`, además de codificación UTF-8. La compilación de los fuentes se verificó con `javac --release 21`; Maven no está instalado en el entorno de revisión, por lo que aún falta ejecutar `mvn clean package` en un equipo con Maven.
 - La ejecución real del CRUD requiere una instancia PostgreSQL y credenciales válidas. No se certifica aquí una prueba contra una base de datos real.
 - La figura de GitHub y las capturas de ejecución del documento deben reemplazarse por capturas auténticas tomadas en el equipo del aprendiz.
 
