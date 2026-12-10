@@ -1,7 +1,31 @@
-# Evidencia 6 — Codificación de módulos del software (AA2-EV01)
+# Evidencia 6 — GA7-220501096-AA2-EV01
 
-Proyecto Java con JDBC y PostgreSQL. El ZIP entregado incluye `pom.xml`, `schema.sql`, `ClienteDao`, modelo `Cliente`, `ConexionBd`, `SeguridadClave` y `PruebaClienteDao`.
+**Codificación de módulos del software: módulo de clientes con Java, JDBC y PostgreSQL.**
 
-**Estado:** inventario del ZIP verificado. Falta publicar los archivos fuente y ejecutar pruebas contra una instancia PostgreSQL para confirmar su funcionamiento. No se deben presentar capturas simuladas como evidencia.
+## Contenido del ZIP revisado
 
-**ZIP de origen:** `JAIRZHINIOBAUTISTA_AA2_EV01.zip`.
+- `schema.sql`: tabla `clientes` con correo único y hash de contraseña.
+- `pom.xml`: dependencia PostgreSQL JDBC 42.7.4 y configuración Java 21.
+- `Cliente.java`: entidad del módulo.
+- `ClienteDao.java`: operaciones CRUD con `PreparedStatement`.
+- `ConexionBd.java`: conexión mediante variables de entorno.
+- `SeguridadClave.java`: hash PBKDF2-HMAC-SHA256 con sal aleatoria.
+- `PruebaClienteDao.java`: prueba manual de inserción, consulta, actualización, listado y eliminación.
+
+## Configuración
+
+1. Crear la base de datos `deportes_db` en PostgreSQL 16.
+2. Ejecutar `schema.sql`.
+3. Configurar `DB_URL`, `DB_USER` y `DB_PASSWORD`.
+4. Compilar y ejecutar con JDK 21 y Maven.
+
+## Observaciones de revisión
+
+- El ZIP contiene los archivos fuente indicados en el documento.
+- El POM debe declarar explícitamente una versión moderna de `maven-compiler-plugin` con `<release>21</release>`; la configuración actual solo declara `maven.compiler.release` y puede depender de la versión efectiva del plugin.
+- La ejecución real del CRUD requiere una instancia PostgreSQL y credenciales válidas. No se certifica aquí una prueba contra una base de datos real.
+- La figura de GitHub y las capturas de ejecución del documento deben reemplazarse por capturas auténticas tomadas en el equipo del aprendiz.
+
+## Estado
+
+Este directorio documenta la evidencia. El ZIP fuente original fue revisado, pero los archivos Java individuales todavía deben incorporarse a esta rama para que el repositorio contenga el proyecto completo.
