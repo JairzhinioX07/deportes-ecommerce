@@ -1,0 +1,1 @@
+Modulo de clientes con JDBC (AA2-EV01). Requisitos: JDK 21, Maven 3.9+ y PostgreSQL 16. Crear deportes_db, ejecutar schema.sql, configurar DB_URL, DB_USER y DB_PASSWORD. Desde la carpeta del proyecto ejecutar mvn clean package. La prueba CRUD se inicia con la clase co.edu.sena.deportes.app.PruebaClienteDao usando el classpath de Maven.
