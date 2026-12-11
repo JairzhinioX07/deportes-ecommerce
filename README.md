@@ -2,16 +2,15 @@
 
 Repositorio de trabajo para las evidencias de la Tecnología en Análisis y Desarrollo de Software, ficha 3336198.
 
-## Estructura
+## Evidencias
+- **Evidencia 6 — JDBC/PostgreSQL:** [rama feature/jdbc-clientes](https://github.com/JairzhinioX07/deportes-ecommerce/tree/feature/jdbc-clientes). Fuentes CRUD, conexión, hash PBKDF2, script SQL y POM Java 21.
+- **Evidencia 7 — Servlet/JSP:** [rama feature/web-clientes](https://github.com/JairzhinioX07/deportes-ecommerce/tree/feature/web-clientes). Proyecto WAR con Servlet 6, JSP/JSTL, JDBC y PostgreSQL.
+- **Evidencia 8 — Spring Boot/React/Capacitor:** [rama feature/registro-cliente](https://github.com/JairzhinioX07/deportes-ecommerce/tree/feature/registro-cliente). API REST, persistencia JPA, formulario React y configuración de empaquetado Android con Capacitor.
 
-- `evidencia-6-jdbc-postgresql/`: módulo Java con JDBC y PostgreSQL (AA2-EV01).
-- `evidencia-7-java-web-servlet-jsp/`: módulo web Java con Servlet y JSP (AA2-EV02).
-- `evidencia-8-spring-boot-react/`: módulo con API Spring Boot y cliente React (AA3-EV01).
+## Estado de pruebas
+La compilación de fuentes de evidencia 6 se verificó con JDK 21 mediante javac. La sintaxis Java de evidencia 7 se verificó con clases stub para la API Servlet; no equivale a compilar con Maven ni a desplegar en Tomcat. Maven, PostgreSQL, SMTP, dependencias npm y Android Studio no están disponibles o configurados en el entorno de revisión. Por ello no se declaran como realizadas las pruebas de integración, el despliegue WAR, la ejecución del backend Spring, el envío de correo ni la generación/ejecución de APK.
 
-## Estado de verificación
-
-Los archivos fuente se incorporarán desde los ZIP de entrega disponibles. La evidencia 7 requiere recuperar o reconstruir su proyecto porque no se encontró un ZIP correspondiente entre los archivos entregados en esta conversación. Las capturas de ejecución se añadirán únicamente después de obtener evidencia real de ejecución; no se consideran verificadas por la sola presencia del código.
+Las capturas de pantalla incluidas en los documentos Word deben ser capturadas durante la ejecución real de los proyectos en un equipo Windows 11. No se sustituyen por imágenes ilustrativas.
 
 ## Autor
-
 Jairzhinio Bautista Sánchez — SENA, ficha 3336198.
