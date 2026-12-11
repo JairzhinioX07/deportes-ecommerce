@@ -1,1 +1,5 @@
-Modulo web de clientes (AA2-EV02). Requisitos: JDK 21, Maven 3.9+, PostgreSQL 16 y Tomcat 10.1. Ejecutar schema.sql en deportes_db, configurar DB_URL/DB_USER/DB_PASSWORD y correr mvn clean verify. Desplegar target/deportes-web.war en Tomcat 10.1.
+Modulo web de clientes (AA2-EV02).
+Requisitos: JDK 21, Maven 3.9+, PostgreSQL 16 y Apache Tomcat 10.1.
+Crear deportes_db, ejecutar schema.sql, configurar DB_URL/DB_USER/DB_PASSWORD.
+Desde deportes-web ejecutar mvn clean verify. Desplegar target/deportes-web.war en Tomcat 10.1.
+Abrir http://localhost:8080/deportes-web/registro.html.

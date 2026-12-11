@@ -1,31 +1,17 @@
 # Evidencia 7 — GA7-220501096-AA2-EV02
 
-Módulo web de registro y consulta de clientes con Java 21, Jakarta Servlet 6, JSP/JSTL, JDBC y PostgreSQL 16.
+Módulo web de clientes: formulario HTML, Servlet 6, JSP/JSTL, JDBC y PostgreSQL 16 (WAR para Tomcat 10.1).
 
-## Estructura
-El proyecto Maven está en `deportes-web/` y genera un WAR para Apache Tomcat 10.1.
-
-## Requisitos
-- JDK 21
-- Apache Maven 3.9+
-- PostgreSQL 16
-- Apache Tomcat 10.1
+## Contenido
+- `deportes-web/`: proyecto Maven (WAR) con `ClienteServlet`, `registro.html`, `lista.jsp`, `confirmacion.jsp` y la capa JDBC.
+- `documento/`: documento Word de la evidencia.
 
 ## Ejecución
-1. Crear la base de datos `deportes_db`.
-2. Conectarse a ella y ejecutar `schema.sql`.
-3. Configurar `DB_URL`, `DB_USER` y `DB_PASSWORD`.
-4. Desde `deportes-web`, ejecutar `mvn clean verify`.
-5. Copiar `target/deportes-web.war` a `$CATALINA_HOME/webapps/` e iniciar Tomcat.
-6. Abrir `http://localhost:8080/deportes-web/registro.html`.
+Crear `deportes_db`, ejecutar `schema.sql`, configurar `DB_URL`, `DB_USER` y `DB_PASSWORD`, ejecutar `mvn clean verify` y desplegar `target/deportes-web.war` en Tomcat 10.1. Abrir `http://localhost:8080/deportes-web/registro.html`.
 
-## Rutas
-- `GET /clientes`: consulta y presenta la lista.
-- `POST /clientes`: valida e inserta el cliente.
-- `GET /registro.html`: muestra el formulario.
+## Verificación realizada (10/12/2026, entorno Linux)
+- Compilación sin errores con JDK 21 y la API de Servlet 6 de Tomcat 10.1.
+- `ClienteServlet` probado contra PostgreSQL 16: POST válido (guarda y reenvía a `confirmacion.jsp`), correo repetido (409), datos incompletos (400) y GET (reenvía a `lista.jsp`).
+- No se certifican el WAR con Maven, el despliegue en Tomcat ni el renderizado de los JSP con JSTL.
 
-## Alcance de pruebas
-Los casos CRUD contra PostgreSQL y el despliegue en Tomcat requieren ejecutar el proyecto en un equipo con esos servicios configurados. No se registran como ejecutados por el solo hecho de publicar el código.
-
-## Rama
-`feature/web-clientes`.
+Rama: `feature/web-clientes`.

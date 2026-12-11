@@ -1,7 +1,11 @@
+# Compilación
 target/
 *.class
+# IDE
 .idea/
 .vscode/
 *.iml
+# Secretos y archivos locales (nunca subir a GitHub)
 .env
+.bash_history
 *.log
