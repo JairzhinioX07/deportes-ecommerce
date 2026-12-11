@@ -1,8 +1,8 @@
 import { StrictMode } from 'react';
 import { createRoot } from 'react-dom/client';
 import RegistroCliente from './RegistroCliente.jsx';
-import './styles.css';
 
+// Punto de entrada de la aplicación: monta el formulario de registro.
 createRoot(document.getElementById('root')).render(
   <StrictMode>
     <RegistroCliente />

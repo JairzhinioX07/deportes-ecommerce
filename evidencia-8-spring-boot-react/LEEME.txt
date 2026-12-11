@@ -1,5 +1,5 @@
-Modulo de registro y verificacion de clientes (AA3-EV01)
-Backend: Spring Boot 3.5 / Java 21 (mvn test / mvn spring-boot:run).
-Frontend: React + Vite en frontend (npm install; npm run dev).
-Aplicacion Android: Capacitor 8; consultar frontend/README-MOVIL.md. Ejecutar npm install, npm run build y npm run android:add para generar el proyecto nativo Android.
-En dispositivo Android fisico configurar VITE_API_URL con la IP LAN o URL HTTPS del backend; localhost apunta al propio telefono.
+Modulo de registro y verificacion de clientes (AA3-EV01).
+Backend: cd backend; mvn test; mvn spring-boot:run.
+Frontend: cd frontend; npm install; npm run dev.
+Movil Android: consultar frontend/README-MOVIL.md; generar android/ con npm run android:add y sincronizar con npm run cap:sync.
+Requiere PostgreSQL y SMTP real configurados por variables de entorno. tokenTarjeta es de demostracion, no una pasarela real.
