@@ -2,19 +2,20 @@
 
 Módulo de clientes con Java 21, JDBC y PostgreSQL 16.
 
-## Código publicado
-El proyecto completo se encuentra en `deportes-ecommerce/`: modelo `Cliente`, DAO CRUD, conexión por variables de entorno, hash PBKDF2, programa `PruebaClienteDao`, script `schema.sql` y POM Maven.
+## Contenido
+- `deportes-ecommerce/`: modelo `Cliente`, DAO CRUD, conexión por variables de entorno, hash PBKDF2, `PruebaClienteDao`, `schema.sql` y POM Maven.
+- `documento/`: documento Word de la evidencia.
 
-## Configuración
-1. Crear la base de datos `deportes_db` en PostgreSQL 16 y ejecutar `schema.sql`.
+## Ejecución
+1. Crear la base `deportes_db` en PostgreSQL 16 y ejecutar `schema.sql`.
 2. Configurar `DB_URL`, `DB_USER` y `DB_PASSWORD`.
-3. Desde la carpeta del proyecto ejecutar `mvn clean package`.
-4. Ejecutar `co.edu.sena.deportes.app.PruebaClienteDao` con el classpath de dependencias.
+3. Desde `deportes-ecommerce`: `mvn clean package` y ejecutar `co.edu.sena.deportes.app.PruebaClienteDao` con el classpath de dependencias.
 
-## Verificación realizada en este entorno
-- Los fuentes Java compilaron con `javac --release 21`.
-- No fue posible ejecutar Maven porque no está instalado en el entorno.
-- La ejecución CRUD no se certifica: no hay instancia PostgreSQL ni controlador JDBC disponible en el entorno de prueba.
-- Las capturas de CRUD deben tomarse después de ejecutar la aplicación contra PostgreSQL real.
+## Verificación realizada (10/12/2026, entorno Linux)
+- Compilación con `javac --release 21 -Xlint:all`: sin errores ni advertencias.
+- `schema.sql` ejecutado en PostgreSQL 16 (repetible).
+- `PruebaClienteDao` ejecutó el CRUD completo contra la base real (insertar, consultar, actualizar, listar y eliminar).
+- No se ejecutó `mvn clean package` (sin acceso a Maven Central); se usó el controlador JDBC 42.7.2.
+- Las capturas de consola y pgAdmin deben tomarse en Windows 11.
 
 Rama: `feature/jdbc-clientes`.
