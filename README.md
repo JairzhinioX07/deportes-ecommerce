@@ -8,9 +8,9 @@ Repositorio de trabajo para las evidencias de la Tecnología en Análisis y Desa
 - **Evidencia 8 — Spring Boot/React/Capacitor:** [rama feature/registro-cliente](https://github.com/JairzhinioX07/deportes-ecommerce/tree/feature/registro-cliente). API REST, persistencia JPA, formulario React y configuración de empaquetado Android con Capacitor.
 
 ## Estado de pruebas
-La compilación de fuentes de evidencia 6 se verificó con JDK 21 mediante javac. La sintaxis Java de evidencia 7 se verificó con clases stub para la API Servlet; no equivale a compilar con Maven ni a desplegar en Tomcat. Maven, PostgreSQL, SMTP, dependencias npm y Android Studio no están disponibles o configurados en el entorno de revisión. Por ello no se declaran como realizadas las pruebas de integración, el despliegue WAR, la ejecución del backend Spring, el envío de correo ni la generación/ejecución de APK.
+Revisión del 10/12/2026 en un entorno Linux. Evidencia 6: compilación con JDK 21 y CRUD ejecutado contra PostgreSQL 16. Evidencia 7: compilación con la API Servlet 6 y ClienteServlet probado contra PostgreSQL 16 (alta, correo repetido, validaciones y listado); no se desplegó en Tomcat. Evidencia 8: npm install, build de Vite y sincronización de Capacitor correctos; no se pudo ejecutar Maven (mvn test) ni el backend, el SMTP real o el APK.
 
-Las capturas de pantalla incluidas en los documentos Word deben ser capturadas durante la ejecución real de los proyectos en un equipo Windows 11. No se sustituyen por imágenes ilustrativas.
+Las capturas de pantalla de los documentos Word deben tomarse durante la ejecución real en Windows 11; no se sustituyen por imágenes ilustrativas.
 
 ## Autor
 Jairzhinio Bautista Sánchez — SENA, ficha 3336198.
